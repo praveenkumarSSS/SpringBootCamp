@@ -20,6 +20,7 @@ public class EmployeeService {
 	public Employee addEmp(Employee emp)
 	{
 return repo.save(emp);
+
 		
 	}
 	
@@ -51,6 +52,8 @@ return repo.findAll();
 	
 	public void deleteEmp(int id)
 	{
+		System.out.println("deleting the record");
+		System.out.println("it should delete");
 		repo.deleteById(id);
 	}
 	
